@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepta Online Service | Digital Seva & Online Portal</title>
+    <style>
+        :root {
+            --primary: #0f4c81;
+            --secondary: #1e88e5;
+            --accent: #f59e0b;
+            --bg: #f4f7fb;
+            --text: #1e293b;
+            --muted: #64748b;
+            --white: #ffffff;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--white);
+            padding: 2.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.4rem;
+            letter-spacing: 0.5px;
+        }
+        header p {
+            font-size: 1.05rem;
+            opacity: 0.92;
+        }
+        .badge {
+            display: inline-block;
+            background: var(--accent);
+            color: #111827;
+            font-weight: 700;
+            padding: 0.25rem 0.85rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            margin-top: 0.8rem;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 1.2rem;
+            border-left: 5px solid var(--accent);
+            padding-left: 0.75rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 2.5rem;
+        }
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 1.4rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            border-top: 4px solid var(--secondary);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+        .card h3 {
+            color: var(--primary);
+            font-size: 1.15rem;
+            margin-bottom: 0.5rem;
+        }
+        .card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+        .contact-box {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 1.8rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+        .contact-box h2 {
+            color: var(--primary);
+            margin-bottom: 0.6rem;
+        }
+        .contact-info {
+            margin-top: 1rem;
+            font-size: 1rem;
+            color: var(--text);
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2.5rem;
+            background: #0f172a;
+            color: #cbd5e1;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Deepta Online Service</h1>
+    <p>আপনার বিশ্বস্ত ডিজিটাল সেবা ও অনলাইন অ্যাপ্লিকেশন সেন্টার</p>
+    <span class="badge">দ্রুত, নির্ভুল ও নির্ভরযোগ্য অনলাইন পরিষেবা</span>
+</header>
+
+<div class="container">
+    <h2 class="section-title">আমাদের প্রধান পরিষেবাসমূহ (Our Services)</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>আধার, প্যান ও ভোটার কার্ড</h3>
+            <p>নতুন প্যান কার্ড আবেদন ও সংশোধন, আধার কার্ড ডাউনলোড ও আপডেট, এবং নতুন ভোটার কার্ড ও সংশোধন সংক্রান্ত সমস্ত কাজ।</p>
+        </div>
+        <div class="card">
+            <h3>রেশন কার্ড ও ই-ডিস্ট্রিক্ট</h3>
+            <p>ডিজিটাল রেশন কার্ড আবেদন, ট্রান্সফার, নাম সংশোধন এবং ইনকাম, রেসিডেন্সিয়াল ও কাস্ট সার্টিফিকেট আবেদন।</p>
+        </div>
+        <div class="card">
+            <h3>চাকরি ও স্কলারশিপ ফর্ম ফিলাপ</h3>
+            <p>SSC, India Post GDS, রাজ্য ও কেন্দ্র সরকারের বিভিন্ন চাকরির আবেদন এবং SVMCM ও OASIS স্কলারশিপ ফর্ম ফিলাপ।</p>
+        </div>
+        <div class="card">
+            <h3>ব্যবসায়িক রেজিস্ট্রেশন ও বিল পেমেন্ট</h3>
+            <p>Udyam (MSME) রেজিস্ট্রেশন, GST আবেদন, ইলেকট্রিক বিল পেমেন্ট, মোবাইল/DTH রিচার্জ এবং আর্জেন্ট ফটো ও প্রিন্টিং।</p>
+        </div>
+    </div>
+
+    <div class="contact-box">
+        <h2>যোগাযোগ ও ঠিকানা</h2>
+        <p>যেকোনো অনলাইন ফর্ম ফিলাপ ও ডিজিটাল পরিষেবার জন্য আজই আমাদের সেন্টারে আসুন।</p>
+        <div class="contact-info">
+            <p><strong>ঠিকানা:</strong> সুভাষ নগর, নীলগঞ্জ বাজার, দত্তপুকুর, বারাসাত, উত্তর ২৪ পরগনা</p>
+            <p><strong>সময়সূচী:</strong> সকাল ৯:০০ টা – রাত ৯:০০ টা (প্রতিদিন খোলা)</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Deepta Online Service. All Rights Reserved.
+</footer>
+
+</body>
+</html>
